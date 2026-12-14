@@ -1,0 +1,28 @@
+# Build output and release packages (published as GitHub Releases, not committed)
+dist/
+build/
+*.dll
+*.zip
+*.o
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Win32/
+ARM64/
+
+# Editors and OS
+.vscode/
+*.bak
+Thumbs.db
+desktop.ini
